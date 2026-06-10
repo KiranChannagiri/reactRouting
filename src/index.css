@@ -1,0 +1,228 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+input {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.8); /* Light border */
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.1
+  ); /* Slightly transparent background */
+  backdrop-filter: blur(5px); /* Glassy effect */
+  box-shadow: 0 4px 6px rgba(255, 255, 255, 0.1); /* Subtle shadow */
+}
+input::placeholder {
+  color: white;
+}
+.navBar {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 10px;
+  align-items: center;
+  background-color: #00a19b;
+  height: 100px;
+  font-weight: 700;
+}
+body {
+  width: 100vw;
+  min-height: 100vh;
+  background-color: #565f64;
+  background-color: black;
+  overflow-x: hidden;
+  padding-bottom: 20px;
+}
+nav a {
+  text-decoration: none;
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 10px;
+  color: white;
+  background-color: #000000;
+  transition: 0.4s all ease-in-out;
+  border-radius: 20px;
+}
+nav a:hover {
+  background-color: white;
+  color: black;
+}
+.navImgFlexbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.switchbtn {
+  display: flex;
+}
+.mercedesHomeImg {
+  width: 400px;
+  height: 400px;
+  border-radius: 20px;
+  display: block;
+  margin-inline: auto;
+}
+.Home {
+  width: 100vw;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.homeFlexbox h1 {
+  font-size: 3rem;
+  color: #c8ccce;
+}
+.title {
+  font-size: 2rem;
+}
+.loginFormFlexBox {
+  display: flex;
+  height: 80vh;
+  justify-content: center;
+  align-items: center;
+  column-gap: 40px;
+}
+.loginFormimg img {
+  width: 400px;
+  height: 400px;
+  border-radius: 20px;
+}
+.leftdiv {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  row-gap: 10px;
+  /* background-color: blue; */
+}
+.desOne,
+.desTwo {
+  font-size: 1.1rem;
+}
+.desTwo {
+  font-style: italic;
+  color: #00a19b;
+  font-weight: 700;
+}
+sup {
+  color: red;
+}
+.lfemailinput input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  color: black;
+}
+.lfpasswordinput input {
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  color: black;
+  width: 95%;
+}
+.lfpasswordeye,
+.crtp span,
+.confp span {
+  display: inline-block;
+  width: 10px;
+  height: 40px;
+  font-size: 1.5rem;
+  transform: translateY(6px);
+  margin-left: 5px;
+}
+.forgotp {
+  text-align: right;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.signin,
+.lging {
+  color: white;
+  background-color: #00a19b;
+  cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.leftline,
+.rightline {
+  width: 40%;
+  height: 5px;
+  background-color: white;
+  border-radius: 3px;
+}
+.underlinefb {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.emaillf {
+  margin: 10px 0px;
+}
+.sfname {
+  display: flex;
+  column-gap: 20px;
+}
+.fname,
+.lname {
+  width: 50%;
+}
+.fname input,
+.lname input,
+.sfemail input,
+.crtp input,
+.confp input {
+  width: 100%;
+  padding: 10px;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+}
+.sfpassword {
+  display: flex;
+  column-gap: 20px;
+}
+.crtp,
+.confp {
+  width: 50%;
+}
+.crtp input,
+.confp input {
+  width: 90%;
+  color: black;
+}
+.crtacc {
+  width: 100%;
+  text-align: center;
+}
+.formsp {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.dashboard {
+  width: 100vw;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sfname input,
+.sfemail input {
+  color: black;
+}
+.fcgoogle {
+  font-size: 1.5rem;
+  transform: translateY(6px);
+  margin-right: 10px;
+}
